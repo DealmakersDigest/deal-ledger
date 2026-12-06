@@ -32,7 +32,7 @@ the commit, and the full history has been public since this repo went live. Anyo
 historically, not investment advice and not predictions about any single stock. The patterns
 are exploratory and small-sample. Every quarter I report back, including the misses.
 
-_Last updated 2026-12-05. 54 live, 6 calibration, 60 tracked total._
+_Last updated 2026-12-06. 55 live, 6 calibration, 61 tracked total._
 
 ## The live table: scored before the outcome was known
 
@@ -55,6 +55,7 @@ The most recent live rows with outcomes in. The full board, newest row first, is
 
 | Company | Deal date | Scored | Posture | Structure | Since announced | 30d | 90d | 1yr | Status | Filing |
 |---|---|---|---|---|---|---|---|---|---|---|
+| F5, Inc. (FFIV) | 2026-12-03 | 2026-12-06 | Empire-building | Complementary | +2.5% (from $391.90) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm) |
 | Hershey Company (The) (HSY) | 2026-11-30 | 2026-12-04 | Empire-building | Complementary | +0.9% (from $178.06) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/hsy-20261130.htm) |
 | Targa Resources (TRGP) | 2026-11-29 | 2026-12-01 | Empire-building | Scale | +8.3% (from $289.83) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/1389170/000119312526481017/d77030d8k.htm) |
 | CF Industries (CF) | 2026-11-24 | 2026-11-25 | Empire-building | Scale | +1.8% (from $116.74) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/1324404/000110465926131497/tm2630563d1_8k.htm) |
