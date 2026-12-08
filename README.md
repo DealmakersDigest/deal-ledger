@@ -47,9 +47,9 @@ The most recent live rows with outcomes in. The full board, newest row first, is
 |---|---|---|---|---|---|---|---|---|---|---|
 | CBRE Group (CBRE) | 2026-10-20 | 2026-10-21 | Empire-building | Scale | +8.1% (from $134.23) | +4.5% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1138118/000119312526426827/cbre-20261020.htm) |
 | Salesforce (CRM) | 2026-10-20 | 2026-10-21 | Empire-building | Complementary | -17.4% (from $242.43) | -20.1% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1108524/000119312526425881/d516983d8k.htm) |
+| Humana (HUM) | 2026-10-13 | 2026-10-14 | Partnership | Cross-industry Scale | +9.0% (from $420.38) | +0.2% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/49071/000004907126000060/hum-20261013.htm) |
+| Workday (WDAY) | 2026-10-12 | 2026-10-14 | Empire-building | Complementary | -1.7% (from $188.25) | -6.7% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000051/wday-20261012.htm) |
 | Steris (STE) | 2026-10-11 | 2026-10-14 | Empire-building | Complementary | +26.5% (from $218.98) | +18.3% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1757898/000119312526420487/d165776d8k.htm) |
-| Viatris (VTRS) | 2026-10-08 | 2026-10-09 | Empire-building | Complementary | +24.4% (from $17.44) | +16.6% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1792044/000114036126039024/ef20083514_8k.htm) |
-| Chevron (CVX) | 2026-10-06 | 2026-10-07 | Focus | Scale | +11.9% (from $207.58) | -2.2% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/93410/000009341026000192/cvx-20261006.htm) |
 
 ### The full board
 
@@ -79,8 +79,8 @@ The most recent live rows with outcomes in. The full board, newest row first, is
 | EQT Corporation (EQT) | 2026-10-25 | 2026-10-27 | Empire-building | Scale | -2.6% (from $54.85) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/33213/000121390026112242/ea0309601-8k425_eqtcorp.htm) |
 | CBRE Group (CBRE) | 2026-10-20 | 2026-10-21 | Empire-building | Scale | +8.1% (from $134.23) | +4.5% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1138118/000119312526426827/cbre-20261020.htm) |
 | Salesforce (CRM) | 2026-10-20 | 2026-10-21 | Empire-building | Complementary | -17.4% (from $242.43) | -20.1% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1108524/000119312526425881/d516983d8k.htm) |
-| Humana (HUM) | 2026-10-13 | 2026-10-14 | Partnership | Cross-industry Scale | +9.0% (from $420.38) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/49071/000004907126000060/hum-20261013.htm) |
-| Workday (WDAY) | 2026-10-12 | 2026-10-14 | Empire-building | Complementary | -1.7% (from $188.25) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000051/wday-20261012.htm) |
+| Humana (HUM) | 2026-10-13 | 2026-10-14 | Partnership | Cross-industry Scale | +9.0% (from $420.38) | +0.2% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/49071/000004907126000060/hum-20261013.htm) |
+| Workday (WDAY) | 2026-10-12 | 2026-10-14 | Empire-building | Complementary | -1.7% (from $188.25) | -6.7% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000051/wday-20261012.htm) |
 | Steris (STE) | 2026-10-11 | 2026-10-14 | Empire-building | Complementary | +26.5% (from $218.98) | +18.3% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1757898/000119312526420487/d165776d8k.htm) |
 | Viatris (VTRS) | 2026-10-08 | 2026-10-09 | Empire-building | Complementary | +24.4% (from $17.44) | +16.6% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1792044/000114036126039024/ef20083514_8k.htm) |
 | Chevron (CVX) | 2026-10-06 | 2026-10-07 | Focus | Scale | +11.9% (from $207.58) | -2.2% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/93410/000009341026000192/cvx-20261006.htm) |
@@ -93,13 +93,13 @@ The most recent live rows with outcomes in. The full board, newest row first, is
 | Vertiv (VRT) | 2026-09-24 | 2026-09-25 | Empire-building | Scale | -22.8% (from $245.30) | -16.2% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1674101/000162828026063311/vrt-20260924.htm) |
 | Akamai Technologies (AKAM) | 2026-09-18 | 2026-09-25 | Partnership | Scale | +7.9% (from $104.52) | -8.3% |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm) |
 | Royal Caribbean Group (RCL) | 2026-09-23 | 2026-09-24 | Partnership | Complementary | +47.1% (from $230.30) | +38.3% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/884887/000110465926109755/tm2625963d1_8k.htm) |
-| TransDigm Group (TDG) | 2026-09-21 | 2026-09-22 | Empire-building | Complementary | +14.4% (from $1,109.65) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/1260221/000126022126000062/tdg-20260921.htm) |
+| TransDigm Group (TDG) | 2026-09-21 | 2026-09-22 | Empire-building | Complementary | +14.4% (from $1,109.65) | +11.7% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1260221/000126022126000062/tdg-20260921.htm) |
 | Generac (GNRC) | 2026-09-16 | 2026-09-17 | Partnership | Scale | +27.1% (from $175.11) | +11.9% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1474735/000143774926030550/gnrc20260915_8k.htm) |
 | Copart (CPRT) | 2026-09-10 | 2026-09-11 | Empire-building | Complementary | -2.1% (from $30.75) | -4.6% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/900075/000119312526388064/d138322d8k.htm) |
 | Analog Devices (ADI) | 2026-09-09 | 2026-09-10 | Empire-building | Complementary | -1.7% (from $365.07) | +8.6% |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057d8k.htm) |
 | GE Aerospace (GE) | 2026-09-08 | 2026-09-09 | Empire-building | Complementary | +7.0% (from $334.91) | -11.5% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/40545/000095014226002501/eh260827362_8k.htm) |
-| Stanley Black & Decker (SWK) | 2026-09-01 | 2026-09-05 | Focus | Scale | +21.7% (from $94.51) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/93556/000119312526383511/d493257d8k.htm) |
-| Nvidia (NVDA) | 2026-09-02 | 2026-09-04 | Empire-building | Complementary | -34.1% (from $224.41) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm) |
+| Stanley Black & Decker (SWK) | 2026-09-01 | 2026-09-05 | Focus | Scale | +21.7% (from $94.51) | -5.8% |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/93556/000119312526383511/d493257d8k.htm) |
+| Nvidia (NVDA) | 2026-09-02 | 2026-09-04 | Empire-building | Complementary | -34.1% (from $224.41) | -5.3% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm) |
 | Vertiv (VRT) | 2026-09-01 | 2026-09-03 | Empire-building | Complementary | -26.4% (from $255.97) | -14.9% |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1674101/000119312526379306/d472406d8k.htm) |
 | Keurig Dr Pepper (KDP) | 2026-08-28 | 2026-09-02 | Focus | Scale | +14.3% (from $32.18) | +2.1% |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1418135/000141813526000055/kdp-20260828.htm) |
 | Schlumberger (SLB) | 2026-08-31 | 2026-09-01 | Empire-building | Complementary | -15.2% (from $60.10) | -21.2% |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/87347/000119312526375358/d106278d8k.htm) |
@@ -108,7 +108,7 @@ The most recent live rows with outcomes in. The full board, newest row first, is
 | WEC Energy Group (WEC) | 2026-08-14 | 2026-08-20 | Empire-building | Scale | +15.0% (from $110.52) | -8.6% |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/783325/000078332526000095/wec-20260814.htm) |
 | Nvidia (NVDA) | 2026-08-17 | 2026-08-18 | Partnership | Complementary | -34.1% (from $225.01) | +1.2% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm) |
 | Newmont (NEM) | 2026-08-10 | 2026-08-16 | Partnership | Scale | +2.7% (from $117.26) | +9.0% |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1164727/000110465926095968/tm2623048d1_8k.htm) |
-| Teledyne Technologies (TDY) | 2026-08-10 | 2026-08-11 &dagger; | Empire-building | Complementary | +0.8% (from $690.25) |  |  |  | pending | [SEC](https://www.sec.gov/Archives/edgar/data/1094285/000109428526000047/tdy-20260810.htm) |
+| Teledyne Technologies (TDY) | 2026-08-10 | 2026-08-11 &dagger; | Empire-building | Complementary | +0.8% (from $690.25) | -11.8% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1094285/000109428526000047/tdy-20260810.htm) |
 | Prologis (PLD) | 2026-08-04 | 2026-08-05 &dagger; | Empire-building | Scale | -1.7% (from $139.05) | -2.6% E |  |  | 30d in | [SEC](https://www.sec.gov/Archives/edgar/data/1045609/000110465926089980/tm2621154d2_8k.htm) |
 | Intercontinental Exchange (ICE) | 2026-07-29 | 2026-08-02 | Empire-building | Complementary | +16.5% (from $154.28) | +0.4% E | +14.4% |  | 90d in | [SEC](https://www.sec.gov/Archives/edgar/data/1571949/000119312526324909/d116245d8k.htm) |
 
