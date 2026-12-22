@@ -1,4 +1,6 @@
 ticker,company,event_date,scored_date,posture,structure,related_party,car_30,car_90,car_252,status,source_url
+4020,Saudi Real Estate Co.,2026-12-22,2026-12-22,Empire-building,Scale,Y,,,,pending,https://www.argaam.com/en/article/articledetail/id/1962925
+4320,Alandalus Property Co.,2026-12-22,2026-12-22,Empire-building,Scale,unknown,,,,pending,https://www.argaam.com/en/article/articledetail/id/1962797
 4090,Taiba Investments Co.,2026-12-14,2026-12-14,Partnership,Complementary,N,,,,pending,https://www.argaam.com/en/article/articledetail/id/1961000
 4280,Kingdom Holding Co.,2026-12-13,2026-12-13,Empire-building,Scale,Y,,,,pending,https://www.argaam.com/en/article/articledetail/id/1960585
 2120,Saudi Advanced Industries Co.,2026-12-10,2026-12-10,Empire-building,Scale,N,,,,pending,https://www.argaam.com/en/article/articledetail/id/1960105
